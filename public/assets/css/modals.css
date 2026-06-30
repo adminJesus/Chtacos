@@ -1,0 +1,87 @@
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+}
+
+.modal-overlay.active {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.modal-content.modal-qr-only {
+    background-color: white;
+    padding: 35px 25px;
+    border-radius: 16px;
+    width: 90%;
+    max-width: 380px;
+    position: relative;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    transform: translateY(-30px);
+    transition: transform 0.3s ease;
+    border: 3px solid #e25311; 
+}
+
+.modal-overlay.active .modal-content.modal-qr-only {
+    transform: translateY(0);
+}
+
+.modal-close {
+    position: absolute;
+    top: 12px;
+    right: 18px;
+    font-size: 28px;
+    font-weight: bold;
+    color: #999;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+.modal-close:hover {
+    color: #ff0000;
+}
+
+.modal-content h2 {
+    margin: 0 0 10px 0;
+    color: #333;
+    font-size: 24px;
+}
+.modal-content p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.4;
+    margin: 0 0 20px 0;
+    text-align: center;
+}
+
+.qr-container {
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-radius: 12px;
+    display: inline-block;
+    box-shadow: inset 0 0 8px rgba(0,0,0,0.05);
+    border: 2px dashed #25D366; 
+    margin-bottom: 15px;
+}
+.qr-container img {
+    display: block;
+    width: 200px;
+    height: 200px;
+}
+
+.qr-subtext {
+    font-weight: bold;
+    color: #0000009f !important;
+    font-size: 15px !important;
+    margin: 0 !important;
+}

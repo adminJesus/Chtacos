@@ -1,0 +1,390 @@
+/* ==========================================
+   ESTILOS BASE Y GENERALES (MENÚ PRINCIPAL)
+   ========================================== */
+body {
+    background-color: #c05111fa;
+    font-size: 18px;
+    text-align: center;
+}
+
+/* Diseño para los textos y/o contenido */
+.title {
+    color: white;
+    text-align: center;
+    margin: 65px 0 65px 0;
+    font-size: 120px;
+    line-height: 0.8;
+}
+
+.container-description h2 {
+    color: white;
+    margin-top: 0;
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.container-inf p {
+    color: white;
+    margin-top: 0;
+    margin: 5px 0 25px 0;
+    font-size: 20px;
+}
+
+h3 {
+    font-size: 24px;
+    text-align: center;
+    color: white;
+}
+
+p {
+    font-size: 25px;
+    text-align: center;
+}
+
+.container-inf {
+    font-size: 24px;
+    color: white;
+}
+
+/* ==========================================
+   TARJETAS DEL MENÚ DE TACOS (GRID)
+   ========================================== */
+.container-card {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 columnas iguales */
+    gap: 25px;
+    padding: 20px;
+    max-width: 1000px;
+    margin: 0 auto; /* Centra todo el contenedor */
+}
+
+.card {
+    transition: all 0.3s ease;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border: 1px solid #ddd;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Seleccionamos la 5ta tarjeta específicamente (Volcanes) */
+.card:nth-child(5) {
+    grid-column: 1 / span 2;
+    justify-self: center;
+    width: 50%;
+}
+
+/* Estilos internos de las tarjetas */
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.card-info {
+    padding: 5px 0;
+    text-align: left;
+}
+
+.card-info h3 {
+    margin-top: 0;
+    color: #e67e22; /* Naranja oscuro para lectura */
+}
+
+/* Hover de las tarjetas del menú */
+.card:hover {
+    transform: translateY(-10px); /* La tarjeta se levanta */
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.2);
+    border-color: orange;
+}
+
+.card:hover img {
+    filter: brightness(1.1);
+    transition: 0.3s;
+}
+
+/* ==========================================
+   SECCIÓN DE MAPAS
+   ========================================== */
+.maps-section {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #fff;
+}
+
+.maps-section h2 {
+    color: orange;
+    margin-bottom: 10px;
+}
+
+.container-maps {
+    max-width: 1000px;
+    margin: 0 auto;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    border: 5px solid white;
+}
+
+.container-maps iframe {
+    display: block;
+    filter: grayscale(0.2);
+    transition: filter 0.3s ease;
+}
+
+.container-maps iframe:hover {
+    filter: grayscale(0);
+}
+
+.container-btn-maps {
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+
+.btn-simple {
+    background-color: #f54848de;
+    color: white !important;
+    text-decoration: none;
+    padding: 15px 30px;
+    display: inline-block;
+    font-weight: bold;
+    font-size: 18px;
+    border-radius: 8px;
+    border: none;
+    box-shadow: none;
+    background-image: none;
+    transition: all 0.3s ease;
+}
+
+.btn-simple:hover {
+    background-color: #c7b835;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(211, 47, 47, 0.4);
+}
+
+/* ==========================================
+   SECCIÓN DE HORARIOS (TABLA)
+   ========================================== */
+.horarios-container {
+    text-align: center;
+    margin: 50px auto;
+    max-width: 850px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.tabla-horarios {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.tabla-horarios th {
+    background-color: orange;
+    color: white;
+    padding: 10px;
+    border-radius: 5px 5px 0 0;
+}
+
+.tabla-horarios td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+    color: #333;
+}
+
+.descanso td {
+    color: #d32f2f;
+    font-weight: bold;
+    background-color: #fff5f5;
+}
+
+.tabla-horarios tr:hover {
+    background-color: #fff9f0;
+}
+
+/* ==========================================
+   REDES SOCIALES (FACEBOOK Y WHATSAPP)
+   ========================================== */
+.contact-section {
+    text-align: center;
+    padding: 30px;
+    color: white;
+}
+
+.contact-links-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    margin-top: 25px;
+}
+
+.contact-item-simple {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.icon-circle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: white;
+    border-radius: 50%;
+    margin-right: 15px;
+    font-size: 1.3rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.text-content {
+    color: white;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+
+.contact-item-simple:hover .text-content {
+    color: #ffee00;
+}
+
+.contact-item-simple:hover .icon-circle {
+    transform: scale(1.1);
+}
+
+/* ==========================================
+   FOOTER PRINCIPAL
+   ========================================== */
+.main-footer {
+    background-color: #1a1a1a;
+    color: white;
+    padding: 40px 0 20px 0;
+    margin-top: 50px;
+    font-family: Arial, sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 250px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.footer-logo {
+    font-size: 30px;
+    color: orange;
+    margin-bottom: 10px;
+}
+
+.footer-section h3 {
+    border-bottom: 2px solid orange;
+    display: inline-block;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+.footer-section p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 5px 0;
+}
+
+.footer-bottom {
+    border-top: 1px solid #333;
+    margin-top: 20px;
+    padding-top: 20px;
+    text-align: center;
+    font-size: 12px;
+    color: #888;
+}
+
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+    }
+}
+
+/* ==================================================================
+   CONTEXTO EXCLUSIVO PARA EL FORMULARIO (Evita conflictos con el menú)
+   ================================================================== */
+.form-context {
+    text-align: left;
+    font-size: 16px;
+    background-color: aqua; /* Tu fondo aqua original para el formulario */
+    min-height: 100vh;
+}
+
+.form-context .container-card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.form-context .card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 450px;
+    border: 1px solid #e0e0e0;
+    display: block; /* Desactiva el Flexbox vertical de las cards de menú */
+}
+
+.form-context .card label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.form-context .card input {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.form-context .btn-enviar {
+    width: 100%;
+    background-color: #ff04048a;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    margin-top: 10px;
+}
+
+.form-context .btn-enviar:hover {
+    background-color: #ff0000;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.form-context .btn-enviar:active {
+    transform: scale(0.98);
+}
