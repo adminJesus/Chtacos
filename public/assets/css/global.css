@@ -1,10 +1,21 @@
 /* ==========================================
    ESTILOS BASE Y GENERALES (MENÚ PRINCIPAL)
    ========================================== */
+html,
 body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    box-sizing: border-box;
     background-color: #c05111fa;
     font-size: 18px;
     text-align: center;
+}
+
+*,
+*:before,
+*:after {
+    box-sizing: inherit;
 }
 
 /* Diseño para los textos y/o contenido */
@@ -51,11 +62,13 @@ p {
    ========================================== */
 .container-card {
     display: grid;
-    grid-template-columns: repeat(2, 1fr); /* 2 columnas iguales */
+    grid-template-columns: repeat(2, 1fr);
+    /* 2 columnas iguales */
     gap: 25px;
     padding: 20px;
     max-width: 1000px;
-    margin: 0 auto; /* Centra todo el contenedor */
+    margin: 0 auto;
+    /* Centra todo el contenedor */
 }
 
 .card {
@@ -93,12 +106,14 @@ p {
 
 .card-info h3 {
     margin-top: 0;
-    color: #e67e22; /* Naranja oscuro para lectura */
+    color: #e67e22;
+    /* Naranja oscuro para lectura */
 }
 
 /* Hover de las tarjetas del menú */
 .card:hover {
-    transform: translateY(-10px); /* La tarjeta se levanta */
+    transform: translateY(-10px);
+    /* La tarjeta se levanta */
     box-shadow: 0 12px 20px rgba(0, 0, 0, 0.2);
     border-color: orange;
 }
@@ -262,7 +277,7 @@ p {
 }
 
 /* ==========================================
-   FOOTER PRINCIPAL
+    FOOTER PRINCIPAL (Modificado)
    ========================================== */
 .main-footer {
     background-color: #1a1a1a;
@@ -270,6 +285,10 @@ p {
     padding: 40px 0 20px 0;
     margin-top: 50px;
     font-family: Arial, sans-serif;
+
+    /* Modificación: Fuerza al footer a ocupar el 100% de la pantalla */
+    width: 100%;
+    display: block;
 }
 
 .footer-container {
@@ -316,6 +335,9 @@ p {
     color: #888;
 }
 
+/* ==========================================
+    RESPONSIVO
+   ========================================== */
 @media (max-width: 768px) {
     .footer-container {
         flex-direction: column;
@@ -328,7 +350,8 @@ p {
 .form-context {
     text-align: left;
     font-size: 16px;
-    background-color: aqua; /* Tu fondo aqua original para el formulario */
+    background-color: aqua;
+    /* Tu fondo aqua original para el formulario */
     min-height: 100vh;
 }
 
@@ -348,7 +371,8 @@ p {
     width: 100%;
     max-width: 450px;
     border: 1px solid #e0e0e0;
-    display: block; /* Desactiva el Flexbox vertical de las cards de menú */
+    display: block;
+    /* Desactiva el Flexbox vertical de las cards de menú */
 }
 
 .form-context .card label {
