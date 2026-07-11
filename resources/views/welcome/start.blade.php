@@ -8,8 +8,8 @@
     <div class="container-description">
         <h2>Dale un vistazo a nuestro menu de Ch'Tacos </h2>
         <!-- <div class="container-inf">
-            <p>Dale un vistazo a nuestro taqueria y pide tu orden, tambien contamos con servicios para eventos.</p>
-        </div> -->
+                                    <p>Dale un vistazo a nuestro taqueria y pide tu orden, tambien contamos con servicios para eventos.</p>
+                                </div> -->
     </div>
     <div id="sec-menu">
         <div class="container-card">
@@ -19,8 +19,8 @@
                 </a>
                 <div class="card-info">
                     <h3>Tacos</h3>
-                    <p>Deliciosos tacos al Pastor, Bistec(Asada), Campechanos, Suadero y Longaniza, con su verdura o si
-                        gusta naturales.</p>
+                    <p>Deliciosos tacos al pastor, bistec (asada), campechanos, suadero y longaniza. Con su verdura o, si
+                        gusta, naturales.</p>
                 </div>
             </div>
             <div class="card">
@@ -29,8 +29,8 @@
                 </a>
                 <div class="card-info" id="sec-gringas">
                     <h3>Gringas</h3>
-                    <p>Contamos con gringas de pastor con su piña y queso si gusta verdura tambien, tambien con la carne de
-                        suadero Bistec(Asada), Longaniza, suadero y si guta campechano.</p>
+                    <p>Contamos con gringas de pastor con queso y piña, acompañadas de verdura si gusta. También las
+                        preparamos con carne de suadero, bistec (asada), longaniza o campechanas.</p>
                 </div>
             </div>
             <div class="card">
@@ -39,9 +39,8 @@
                 </a>
                 <div class="card-info" id="sec-alambres">
                     <h3>Alambres</h3>
-                    <p>Servimos un platillo que sale 15 tacos, suficientes paar dos personas, se le hecha chile morron,
-                        cebolla,
-                        queso o asu gusto con la carne que guste.</p>
+                    <p>ervimos un platillo que incluye 15 tacos, suficientes para dos personas. Se les echa chile morrón,
+                        cebolla, queso o al gusto, con la carne que prefiera."</p>
                 </div>
             </div>
             <div class="card">
@@ -50,8 +49,8 @@
                 </a>
                 <div class="card-info" id="sec-tortas">
                     <h3>Tortas</h3>
-                    <p>Servimos Tortas u tambien conocidas "Tortugas", contiene pastor, queso, piña y verdura o a su gusto,
-                        tambien puede ser de suadero, Bistec(Asada), Longaniza y incluso de campechano.</p>
+                    <p>Servimos tortas, también conocidas como 'tortugas'. Llevan carne al pastor, queso, piña y verdura (o
+                        al gusto); también pueden ser de suadero, bistec (asada), longaniza o incluso campechanas.</p>
                 </div>
             </div>
             <div class="card" id="sec-volcanes">
@@ -60,9 +59,9 @@
                 </a>
                 <div class="card-info">
                     <h3>Volcanes</h3>
-                    <p>Los volcanes son muy ricas, la tortilla esta dorado, lleva carne de pastor, Bistec(Asada) o de la que
-                        guste qeu le sirvamos, lleva una capa de queso y si es de pastor de le pone piña y verdura o
-                        natural.
+                    <p>Los volcanes son deliciosos: la tortilla va doradita con una capa de queso fundido y la carne de su
+                        elección (pastor, bistec asada o la que guste). Si lo pide de pastor, se le añade piña y verdura, o
+                        naturales si lo prefiere."
                     </p>
                 </div>
             </div>
